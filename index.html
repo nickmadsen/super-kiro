@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Super Kiro World</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="menu-screen" class="screen active">
+            <h1>Super Kiro World</h1>
+            <div id="level-select">
+                <h2>Select Level</h2>
+                <button class="level-btn" data-level="1">Level 1: The Beginning</button>
+                <button class="level-btn" data-level="2">Level 2: Sky High</button>
+                <button class="level-btn" data-level="3">Level 3: The Gauntlet</button>
+            </div>
+        </div>
+        
+        <div id="game-screen" class="screen">
+            <div id="hud">
+                <div id="score">Score: 0</div>
+                <div id="high-score">High Score: 0</div>
+                <div id="lives">Lives: 4</div>
+                <div id="level-name">Level 1</div>
+            </div>
+            <canvas id="gameCanvas"></canvas>
+            <div id="controls-hint">Arrow Keys or WASD to Move | Space to Jump</div>
+        </div>
+        
+        <div id="game-over-screen" class="screen">
+            <h1>Game Over</h1>
+            <p id="final-score">Final Score: 0</p>
+            <button id="restart-btn">Return to Menu</button>
+        </div>
+        
+        <div id="level-complete-screen" class="screen">
+            <h1>Level Complete!</h1>
+            <p id="level-score">Score: 0</p>
+            <button id="next-level-btn">Next Level</button>
+            <button id="menu-btn">Return to Menu</button>
+        </div>
+    </div>
+    
+    <script src="game.js"></script>
+</body>
+</html>

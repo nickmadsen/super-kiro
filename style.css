@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Courier New', monospace;
+    background: #0a0a0a;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+#game-container {
+    width: 100%;
+    max-width: 1200px;
+    position: relative;
+}
+
+.screen {
+    display: none;
+    text-align: center;
+}
+
+.screen.active {
+    display: block;
+}
+
+#menu-screen {
+    padding: 40px;
+}
+
+#menu-screen h1 {
+    font-size: 4rem;
+    color: #790ECB;
+    margin-bottom: 40px;
+    text-shadow: 0 0 20px rgba(121, 14, 203, 0.5);
+}
+
+#level-select h2 {
+    font-size: 2rem;
+    margin-bottom: 30px;
+    color: #cccccc;
+}
+
+.level-btn {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    margin: 20px auto;
+    padding: 20px;
+    font-size: 1.5rem;
+    font-family: 'Courier New', monospace;
+    background: #790ECB;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.level-btn:hover {
+    background: #9a3de8;
+    transform: scale(1.05);
+}
+
+#game-screen {
+    position: relative;
+}
+
+#hud {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background: rgba(10, 10, 10, 0.9);
+    font-size: 1.5rem;
+    border-bottom: 2px solid #790ECB;
+}
+
+#score, #lives, #level-name {
+    color: #ffffff;
+}
+
+#gameCanvas {
+    display: block;
+    width: 100%;
+    background: #1a1a1a;
+    image-rendering: pixelated;
+    image-rendering: crisp-edges;
+}
+
+#controls-hint {
+    padding: 10px;
+    background: rgba(10, 10, 10, 0.9);
+    color: #999;
+    font-size: 0.9rem;
+    border-top: 1px solid #333;
+}
+
+#game-over-screen, #level-complete-screen {
+    padding: 60px 40px;
+}
+
+#game-over-screen h1 {
+    font-size: 3.5rem;
+    color: #ff4444;
+    margin-bottom: 30px;
+}
+
+#level-complete-screen h1 {
+    font-size: 3.5rem;
+    color: #790ECB;
+    margin-bottom: 30px;
+    text-shadow: 0 0 20px rgba(121, 14, 203, 0.5);
+}
+
+#final-score, #level-score {
+    font-size: 2rem;
+    margin-bottom: 40px;
+    color: #cccccc;
+}
+
+#restart-btn, #next-level-btn, #menu-btn {
+    padding: 15px 40px;
+    font-size: 1.3rem;
+    font-family: 'Courier New', monospace;
+    background: #790ECB;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin: 10px;
+    transition: all 0.2s;
+}
+
+#restart-btn:hover, #next-level-btn:hover, #menu-btn:hover {
+    background: #9a3de8;
+    transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+    #menu-screen h1 {
+        font-size: 2.5rem;
+    }
+    
+    #hud {
+        font-size: 1rem;
+        padding: 10px;
+    }
+}
